@@ -1,0 +1,7 @@
+*.zip
+*.tar
+*.tar.gz
+*.pcap
+*.cap
+.DS_Store
+Thumbs.db
